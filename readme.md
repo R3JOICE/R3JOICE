@@ -33,7 +33,7 @@ Chị à, em mong chị hãy chăm sóc bản thân thật tốt. Đừng bỏ b
 Em không biết phải nói thêm gì nữa. Có quá nhiều điều em muốn chị biết, nhưng em lại chẳng tìm được cách nào để nói cho hết. Nếu có một điều em muốn chị nhớ, thì đó là: em chưa từng hối tiếc vì đã gặp chị, cũng chưa từng hối tiếc vì đã yêu chị. Cảm ơn chị vì đã là chị. Cảm ơn vì đã cho em được yêu thương một người tuyệt vời đến vậy.
 Em yêu chị. Nhiều nhiều lắm.
 
-Thương chị,<br/>
+Thương chị,hẹn gặp chị vào ngày mai. Dù em không chắc bản thân có thể hay không.<br/>
 </p>
 
 <br/>
